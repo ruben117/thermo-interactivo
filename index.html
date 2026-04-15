@@ -25,7 +25,7 @@
 
     <div class="form-group">
       <label class="form-label">Usuario</label>
-      <input type="text" class="form-input" id="inp-user" placeholder="usuario@empresa.com" value="carlos.ruiz@labmx.com">
+      <input type="text" class="form-input" id="inp-user" placeholder="usuario@empresa.com" value="daniela@thermofisher.com">
     </div>
 
     <div class="form-group">
@@ -47,7 +47,7 @@
 
   <nav class="navbar navbar--s2">
     <div class="nav-logo" onclick="navigate('s-dashboard')">
-      <img src="./images/Logo Thermo.png" alt="Thermo Fisher Scientific" class="nav-logo-img">
+      <img src="./images/logo-thermo-header.png" alt="Thermo Fisher Scientific" class="nav-logo-img">
     </div>
     <div class="nav-spacer"></div>
     <div class="nav-items nav-items--s2">
@@ -81,7 +81,7 @@
     <span class="section-label">Equipos Activos</span>
     <div class="card-row">
       <div class="equip-card">
-        <div class="equip-card__img" style="background-image:url('./images/equipos-arl-performx.png')"></div>
+        <div class="equip-card__img" style="background-image:url('./images/equipos-arl-performx-ficha.png')"></div>
         <div class="equip-card__body">
           <div class="status-badge">
             <div class="status-dot"></div>
@@ -89,10 +89,11 @@
           </div>
           <span class="equip-name">ARL PERFORM'X</span>
           <button class="equip-btn equip-btn--active" onclick="navigate('s-academy')">Ir a la Academia</button>
+          <button class="equip-btn equip-btn--ficha" onclick="navigate('s-product-performx')">Ver Ficha Técnica</button>
         </div>
       </div>
       <div class="equip-card">
-        <div class="equip-card__img" style="background-image:url('./images/equipos-arl-optimx.png')"></div>
+        <div class="equip-card__img" style="background-image:url('./images/equipos-arl-optimx-ficha.png')"></div>
         <div class="equip-card__body">
           <div class="status-badge">
             <div class="status-dot"></div>
@@ -100,6 +101,7 @@
           </div>
           <span class="equip-name">ARL OPTIM'X</span>
           <button class="equip-btn equip-btn--active" onclick="navigate('s-academy')">Ir a la Academia</button>
+          <button class="equip-btn equip-btn--ficha" onclick="navigate('s-product-optimx')">Ver Ficha Técnica</button>
         </div>
       </div>
     </div>
@@ -107,7 +109,7 @@
     <span class="section-label">Equipos Disponibles</span>
     <div class="card-row">
       <div class="equip-card">
-        <div class="equip-card__img" style="background-image:url('./images/equipos-arl-optimx.png')">
+        <div class="equip-card__img" style="background-image:url('./images/equipos-arl-quantx-ficha.png')">
           <div class="equip-card__lock-overlay">
             <svg width="36" height="36" viewBox="0 0 24 24" fill="none" stroke="#6B7280" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
               <rect width="18" height="11" x="3" y="11" rx="2" ry="2"/>
@@ -116,12 +118,12 @@
           </div>
         </div>
         <div class="equip-card__body">
-          <span class="equip-name equip-name--muted">ARL OPTIM'X</span>
-          <button class="equip-btn equip-btn--locked" onclick="navigate('s-product')">Ver Ficha Técnica</button>
+          <span class="equip-name equip-name--muted">ARL QUANT'X</span>
+          <button class="equip-btn equip-btn--locked" onclick="navigate('s-product-quantx')">Ver Ficha Técnica</button>
         </div>
       </div>
       <div class="equip-card">
-        <div class="equip-card__img" style="background-image:url('./images/equipos-arl-9900-xrf-xrd.png')">
+        <div class="equip-card__img" style="background-image:url('./images/equipos-arl-9900-xrf-xrd-ficha.png')">
           <div class="equip-card__lock-overlay">
             <svg width="36" height="36" viewBox="0 0 24 24" fill="none" stroke="#6B7280" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
               <rect width="18" height="11" x="3" y="11" rx="2" ry="2"/>
@@ -131,7 +133,7 @@
         </div>
         <div class="equip-card__body">
           <span class="equip-name equip-name--muted">ARL 9900 XRF/XRD</span>
-          <button class="equip-btn equip-btn--locked" onclick="navigate('s-product')">Ver Ficha Técnica</button>
+          <button class="equip-btn equip-btn--locked" onclick="navigate('s-product-9900')">Ver Ficha Técnica</button>
         </div>
       </div>
     </div>
@@ -146,7 +148,7 @@
 
   <nav class="navbar navbar--alt">
     <div class="nav-logo" onclick="navigate('s-dashboard')">
-      <img src="./images/Logo Thermo.png" alt="Thermo Fisher Scientific" class="nav-logo-img">
+      <img src="./images/logo-thermo-header.png" alt="Thermo Fisher Scientific" class="nav-logo-img">
     </div>
     <div class="nav-items">
       <a class="nav-item nav-item--alt" onclick="navigate('s-academy')">Webinars</a>
@@ -281,55 +283,219 @@
 
 
 <!-- =====================================================
-     SCREEN 4 – PRODUCT SHEET
+     SCREEN 4a – FICHA: ARL PERFORM'X
      ===================================================== -->
-<div class="screen screen-product" id="s-product">
-
+<div class="screen screen-product" id="s-product-performx">
   <nav class="navbar navbar--alt">
     <div class="nav-logo" onclick="navigate('s-dashboard')">
-      <img src="./images/Logo Thermo.png" alt="Thermo Fisher Scientific" class="nav-logo-img">
+      <img src="./images/logo-thermo-header.png" alt="Thermo Fisher Scientific" class="nav-logo-img">
     </div>
     <div class="nav-items">
+      <a class="nav-item nav-item--alt" onclick="navigate('s-dashboard')">Dashboard</a>
       <a class="nav-item nav-item--alt">Webinars</a>
-      <a class="nav-item nav-item--alt">Blog</a>
-      <a class="nav-item nav-item--alt">Calendario de Eventos</a>
       <a class="nav-item nav-item--alt">Material Digital</a>
       <a class="nav-item nav-item--alt">Tus Beneficios</a>
     </div>
-    <button class="hamburger" onclick="toggleMenu('menu-s4')" aria-label="Menú">
+    <button class="hamburger" onclick="toggleMenu('menu-sp1')" aria-label="Menú">
       <span></span><span></span><span></span>
     </button>
-    <div class="nav-drawer" id="menu-s4">
+    <div class="nav-drawer" id="menu-sp1">
+      <div class="nav-drawer-item" onclick="navigate('s-dashboard');closeMenu('menu-sp1')">Dashboard</div>
       <div class="nav-drawer-item">Webinars</div>
-      <div class="nav-drawer-item">Blog</div>
-      <div class="nav-drawer-item">Calendario de Eventos</div>
       <div class="nav-drawer-item">Material Digital</div>
       <div class="nav-drawer-item">Tus Beneficios</div>
     </div>
   </nav>
 
   <div class="product-hero">
-    <div class="product-hero-img">
-      <span class="product-img-tag">ARL 9900 XRF/XRD</span>
+    <div class="product-hero-img" style="background-image:url('./images/equipos-arl-performx-ficha.png'); background-size:contain; background-color:#f8f8f8; background-position:center;">
     </div>
     <div class="product-details">
-      <span class="product-bc">Dashboard  /  Catálogo  /  ARL 9900 XRF/XRD</span>
-      <span class="product-name">ARL 9900 XRF/XRD</span>
-      <p class="product-tagline">Analizador combinado XRF/XRD de última generación para análisis elemental y de fases simultáneo en entornos industriales exigentes.</p>
+      <span class="product-bc" onclick="navigate('s-dashboard')" style="cursor:pointer;">Dashboard  /  Catálogo  /  ARL PERFORM'X</span>
+      <span class="product-name">ARL PERFORM'X</span>
+      <p class="product-tagline">Espectrómetro WDXRF secuencial de alta precisión para análisis elemental de Berilio a Uranio en aplicaciones industriales y de investigación.</p>
       <div class="product-divider"></div>
       <span class="specs-title">ESPECIFICACIONES TÉCNICAS</span>
       <div class="specs-list">
-        <span class="spec-item">•  Tecnología: Fluorescencia de rayos X (XRF) + Difracción (XRD) combinada</span>
-        <span class="spec-item">•  Rango elemental: Berilio (Be) a Americio (Am), de trazas a %; 100% simultáneo</span>
-        <span class="spec-item">•  Detector: SDD de alta resolución energética + detector de difracción 2D</span>
+        <span class="spec-item">•  Tecnología: Fluorescencia de Rayos X por Dispersión de Longitud de Onda (WDXRF) secuencial</span>
+        <span class="spec-item">•  Rango elemental: Berilio (Be) a Uranio (U); de trazas (ppm) a porcentajes mayores</span>
+        <span class="spec-item">•  Detector: Detector de flujo proporcional + detector sellado de alta estabilidad</span>
+        <span class="spec-item">•  Aplicaciones: Cemento, minería, siderurgia, petroquímica, plásticos y polímeros</span>
+        <span class="spec-item">•  Normas: ISO 29581, ASTM C114, EN 196-2, IP, DIN — certificado IEC 61010-1</span>
+      </div>
+      <div class="prod-btn-row">
+        <button class="prod-btn prod-btn--primary">Solicitar Cotización</button>
+        <button class="prod-btn prod-btn--outline">Descargar Brochure PDF</button>
+      </div>
+    </div>
+  </div>
+
+  <div class="product-footer">
+    <span class="footer-left">© 2025 Thermo Fisher Scientific Inc. Todos los derechos reservados.</span>
+    <div class="footer-right">
+      <span class="footer-link">info.latam@thermofisher.com</span>
+      <span class="footer-link">+52 (55) 5091-0800</span>
+      <span class="footer-link footer-link--red">thermofisher.com/mx</span>
+    </div>
+  </div>
+</div>
+
+<!-- =====================================================
+     SCREEN 4b – FICHA: ARL OPTIM'X
+     ===================================================== -->
+<div class="screen screen-product" id="s-product-optimx">
+  <nav class="navbar navbar--alt">
+    <div class="nav-logo" onclick="navigate('s-dashboard')">
+      <img src="./images/logo-thermo-header.png" alt="Thermo Fisher Scientific" class="nav-logo-img">
+    </div>
+    <div class="nav-items">
+      <a class="nav-item nav-item--alt" onclick="navigate('s-dashboard')">Dashboard</a>
+      <a class="nav-item nav-item--alt">Webinars</a>
+      <a class="nav-item nav-item--alt">Material Digital</a>
+      <a class="nav-item nav-item--alt">Tus Beneficios</a>
+    </div>
+    <button class="hamburger" onclick="toggleMenu('menu-sp2')" aria-label="Menú">
+      <span></span><span></span><span></span>
+    </button>
+    <div class="nav-drawer" id="menu-sp2">
+      <div class="nav-drawer-item" onclick="navigate('s-dashboard');closeMenu('menu-sp2')">Dashboard</div>
+      <div class="nav-drawer-item">Webinars</div>
+      <div class="nav-drawer-item">Material Digital</div>
+      <div class="nav-drawer-item">Tus Beneficios</div>
+    </div>
+  </nav>
+
+  <div class="product-hero">
+    <div class="product-hero-img" style="background-image:url('./images/equipos-arl-optimx-ficha.png'); background-size:contain; background-color:#f8f8f8; background-position:center;">
+    </div>
+    <div class="product-details">
+      <span class="product-bc" onclick="navigate('s-dashboard')" style="cursor:pointer;">Dashboard  /  Catálogo  /  ARL OPTIM'X</span>
+      <span class="product-name">ARL OPTIM'X</span>
+      <p class="product-tagline">Espectrómetro WDXRF simultáneo para control de proceso en línea. Análisis de hasta 28 elementos de forma simultánea con máxima velocidad y repetibilidad.</p>
+      <div class="product-divider"></div>
+      <span class="specs-title">ESPECIFICACIONES TÉCNICAS</span>
+      <div class="specs-list">
+        <span class="spec-item">•  Tecnología: Fluorescencia de Rayos X por Dispersión de Longitud de Onda (WDXRF) simultánea</span>
+        <span class="spec-item">•  Rango elemental: Boro (B) a Uranio (U); hasta 28 elementos de forma simultánea</span>
+        <span class="spec-item">•  Detector: Detectores fijos especializados por elemento (flujo + sellados de alta resolución)</span>
+        <span class="spec-item">•  Aplicaciones: Control de proceso para cemento, acero, minería y vidrio</span>
+        <span class="spec-item">•  Normas: ISO 29581, ASTM, EN 196, DIN — certificado conforme a IEC 61010-1</span>
+      </div>
+      <div class="prod-btn-row">
+        <button class="prod-btn prod-btn--primary">Solicitar Cotización</button>
+        <button class="prod-btn prod-btn--outline">Descargar Brochure PDF</button>
+      </div>
+    </div>
+  </div>
+
+  <div class="product-footer">
+    <span class="footer-left">© 2025 Thermo Fisher Scientific Inc. Todos los derechos reservados.</span>
+    <div class="footer-right">
+      <span class="footer-link">info.latam@thermofisher.com</span>
+      <span class="footer-link">+52 (55) 5091-0800</span>
+      <span class="footer-link footer-link--red">thermofisher.com/mx</span>
+    </div>
+  </div>
+</div>
+
+<!-- =====================================================
+     SCREEN 4c – FICHA: ARL QUANT'X
+     ===================================================== -->
+<div class="screen screen-product" id="s-product-quantx">
+  <nav class="navbar navbar--alt">
+    <div class="nav-logo" onclick="navigate('s-dashboard')">
+      <img src="./images/logo-thermo-header.png" alt="Thermo Fisher Scientific" class="nav-logo-img">
+    </div>
+    <div class="nav-items">
+      <a class="nav-item nav-item--alt" onclick="navigate('s-dashboard')">Dashboard</a>
+      <a class="nav-item nav-item--alt">Webinars</a>
+      <a class="nav-item nav-item--alt">Material Digital</a>
+      <a class="nav-item nav-item--alt">Tus Beneficios</a>
+    </div>
+    <button class="hamburger" onclick="toggleMenu('menu-sp3')" aria-label="Menú">
+      <span></span><span></span><span></span>
+    </button>
+    <div class="nav-drawer" id="menu-sp3">
+      <div class="nav-drawer-item" onclick="navigate('s-dashboard');closeMenu('menu-sp3')">Dashboard</div>
+      <div class="nav-drawer-item">Webinars</div>
+      <div class="nav-drawer-item">Material Digital</div>
+      <div class="nav-drawer-item">Tus Beneficios</div>
+    </div>
+  </nav>
+
+  <div class="product-hero">
+    <div class="product-hero-img" style="background-image:url('./images/equipos-arl-quantx-ficha.png'); background-size:contain; background-color:#f8f8f8; background-position:center;">
+    </div>
+    <div class="product-details">
+      <span class="product-bc" onclick="navigate('s-dashboard')" style="cursor:pointer;">Dashboard  /  Catálogo  /  ARL QUANT'X</span>
+      <span class="product-name">ARL QUANT'X</span>
+      <p class="product-tagline">Espectrómetro EDXRF de mesa compacto para análisis elemental no destructivo. Ideal para control de calidad, cumplimiento RoHS y análisis en campo.</p>
+      <div class="product-divider"></div>
+      <span class="specs-title">ESPECIFICACIONES TÉCNICAS</span>
+      <div class="specs-list">
+        <span class="spec-item">•  Tecnología: Fluorescencia de Rayos X por Dispersión de Energía (EDXRF), equipo de mesa</span>
+        <span class="spec-item">•  Rango elemental: Sodio (Na) a Americio (Am); análisis no destructivo, sin preparación</span>
+        <span class="spec-item">•  Detector: Silicon Drift Detector (SDD) enfriado por Peltier, resolución &lt;145 eV @MnKα</span>
+        <span class="spec-item">•  Aplicaciones: RoHS/WEEE, minería, arqueología, alimentos, farmacéutica, joyería</span>
+        <span class="spec-item">•  Normas: ISO 18414, IEC 62321 (RoHS), ASTM F2853, EN 15343</span>
+      </div>
+      <div class="prod-btn-row">
+        <button class="prod-btn prod-btn--primary">Solicitar Cotización</button>
+        <button class="prod-btn prod-btn--outline">Descargar Brochure PDF</button>
+      </div>
+    </div>
+  </div>
+
+  <div class="product-footer">
+    <span class="footer-left">© 2025 Thermo Fisher Scientific Inc. Todos los derechos reservados.</span>
+    <div class="footer-right">
+      <span class="footer-link">info.latam@thermofisher.com</span>
+      <span class="footer-link">+52 (55) 5091-0800</span>
+      <span class="footer-link footer-link--red">thermofisher.com/mx</span>
+    </div>
+  </div>
+</div>
+
+<!-- =====================================================
+     SCREEN 4d – FICHA: ARL 9900 XRF/XRD
+     ===================================================== -->
+<div class="screen screen-product" id="s-product-9900">
+  <nav class="navbar navbar--alt">
+    <div class="nav-logo" onclick="navigate('s-dashboard')">
+      <img src="./images/logo-thermo-header.png" alt="Thermo Fisher Scientific" class="nav-logo-img">
+    </div>
+    <div class="nav-items">
+      <a class="nav-item nav-item--alt" onclick="navigate('s-dashboard')">Dashboard</a>
+      <a class="nav-item nav-item--alt">Webinars</a>
+      <a class="nav-item nav-item--alt">Material Digital</a>
+      <a class="nav-item nav-item--alt">Tus Beneficios</a>
+    </div>
+    <button class="hamburger" onclick="toggleMenu('menu-sp4')" aria-label="Menú">
+      <span></span><span></span><span></span>
+    </button>
+    <div class="nav-drawer" id="menu-sp4">
+      <div class="nav-drawer-item" onclick="navigate('s-dashboard');closeMenu('menu-sp4')">Dashboard</div>
+      <div class="nav-drawer-item">Webinars</div>
+      <div class="nav-drawer-item">Material Digital</div>
+      <div class="nav-drawer-item">Tus Beneficios</div>
+    </div>
+  </nav>
+
+  <div class="product-hero">
+    <div class="product-hero-img" style="background-image:url('./images/equipos-arl-9900-xrf-xrd-ficha.png'); background-size:contain; background-color:#f8f8f8; background-position:center;">
+    </div>
+    <div class="product-details">
+      <span class="product-bc" onclick="navigate('s-dashboard')" style="cursor:pointer;">Dashboard  /  Catálogo  /  ARL 9900 XRF/XRD</span>
+      <span class="product-name">ARL 9900 XRF/XRD</span>
+      <p class="product-tagline">Analizador combinado XRF/XRD de última generación para análisis elemental y de fases simultáneo en una sola medición, sin preparación adicional.</p>
+      <div class="product-divider"></div>
+      <span class="specs-title">ESPECIFICACIONES TÉCNICAS</span>
+      <div class="specs-list">
+        <span class="spec-item">•  Tecnología: Fluorescencia de rayos X (XRF) + Difracción (XRD) combinada en un solo equipo</span>
+        <span class="spec-item">•  Rango elemental: Berilio (Be) a Americio (Am), de trazas a %; análisis 100% simultáneo</span>
+        <span class="spec-item">•  Detector: SDD de alta resolución energética + detector de difracción 2D de área</span>
         <span class="spec-item">•  Preparación de muestra: Mínima — sólidos, polvos, líquidos y capas delgadas</span>
         <span class="spec-item">•  Normas: ISO, ASTM, EN aplicables a industria cementera, minería y metalurgia</span>
-      </div>
-      <div class="video-thumb">
-        <div class="video-play-circle">
-          <svg width="22" height="22" viewBox="0 0 24 24" fill="#FFFFFF" stroke="#FFFFFF" stroke-width="1"><polygon points="5 3 19 12 5 21 5 3"/></svg>
-        </div>
-        <span class="video-label">Ver video del producto — ARL 9900 XRF/XRD</span>
       </div>
       <div class="prod-btn-row">
         <button class="prod-btn prod-btn--primary">Solicitar Cotización</button>
@@ -356,7 +522,7 @@
 
   <nav class="navbar navbar--alt">
     <div class="nav-logo" onclick="navigate('s-dashboard')">
-      <img src="./images/Logo Thermo.png" alt="Thermo Fisher Scientific" class="nav-logo-img">
+      <img src="./images/logo-thermo-header.png" alt="Thermo Fisher Scientific" class="nav-logo-img">
     </div>
     <div class="nav-items">
       <a class="nav-item nav-item--alt">Webinars</a>
@@ -489,7 +655,7 @@
 
   <nav class="navbar navbar--alt">
     <div class="nav-logo" onclick="navigate('s-dashboard')">
-      <img src="./images/Logo Thermo.png" alt="Thermo Fisher Scientific" class="nav-logo-img">
+      <img src="./images/logo-thermo-header.png" alt="Thermo Fisher Scientific" class="nav-logo-img">
     </div>
     <div class="nav-items">
       <a class="nav-item nav-item--alt">Webinars</a>

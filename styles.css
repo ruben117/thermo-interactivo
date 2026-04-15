@@ -123,7 +123,7 @@ img { display: block; }
 .login-logo-block {
   display: flex; flex-direction: column; align-items: center; gap: 10px; width: 100%;
 }
-.login-logo-img { height: 52px; width: auto; object-fit: contain; }
+.login-logo-img { height: 100px; width: auto; object-fit: contain; }
 .login-subtitle { font-size: 12px; font-weight: 400; color: #888888; text-align: center; }
 .login-divider { width: 100%; height: 1px; background: #E5E5E5; }
 
@@ -184,7 +184,7 @@ img { display: block; }
 }
 .equip-card__img {
   height: 200px; flex-shrink: 0;
-  background: center / cover no-repeat;
+  background: center / 23% no-repeat;
   position: relative;
 }
 .equip-card__lock-overlay {
@@ -212,6 +212,11 @@ img { display: block; }
 }
 .equip-btn--active { background: #E71316; color: #FFFFFF; }
 .equip-btn--active:hover { background: #A6192E; }
+.equip-btn--ficha {
+  background: transparent; color: #E71316;
+  border: 1.5px solid #E71316; font-size: 13px; height: 36px;
+}
+.equip-btn--ficha:hover { background: #fff5f5; }
 .equip-btn--locked {
   background: #F3F4F6; color: #6B7280;
   border: 1px solid #D1D5DB; cursor: default;
