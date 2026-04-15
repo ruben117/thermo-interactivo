@@ -713,7 +713,7 @@ img { display: block; }
   }
   /* Show sidebar steps horizontally on tablet */
   .academy-sidebar > .sb-section-title { margin-bottom: 12px; }
-  .progress-step { flex-direction: column; align-items: flex-start; }
+  .progress-step { flex-direction: row-reverse; align-items: flex-start; }
   .step-line { display: none; }
   .academy-main { padding: 16px; }
 
