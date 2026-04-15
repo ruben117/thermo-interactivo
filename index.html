@@ -1,0 +1,588 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Thermo Fisher Scientific – Portal de Lealtad B2B</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<!-- =====================================================
+     SCREEN 1 – LOGIN
+     ===================================================== -->
+<div class="screen screen-login active" id="s-login">
+  <div class="login-bg"></div>
+  <div class="login-overlay"></div>
+
+  <div class="login-card">
+    <div class="login-logo-block">
+      <img src="./images/Logo Thermo.png" alt="Thermo Fisher Scientific" class="login-logo-img">
+      <span class="login-subtitle">Portal de Lealtad B2B</span>
+    </div>
+
+    <div class="login-divider"></div>
+
+    <div class="form-group">
+      <label class="form-label">Usuario</label>
+      <input type="text" class="form-input" id="inp-user" placeholder="usuario@empresa.com" value="carlos.ruiz@labmx.com">
+    </div>
+
+    <div class="form-group">
+      <label class="form-label">Contraseña</label>
+      <input type="password" class="form-input" id="inp-pass" placeholder="••••••••" value="password">
+    </div>
+
+    <span class="login-forgot">¿Olvidaste tu contraseña?</span>
+
+    <button class="login-btn" onclick="navigate('s-dashboard')">Ingresar</button>
+  </div>
+</div>
+
+
+<!-- =====================================================
+     SCREEN 2 – DASHBOARD
+     ===================================================== -->
+<div class="screen screen-dashboard" id="s-dashboard">
+
+  <nav class="navbar navbar--s2">
+    <div class="nav-logo" onclick="navigate('s-dashboard')">
+      <img src="./images/Logo Thermo.png" alt="Thermo Fisher Scientific" class="nav-logo-img">
+    </div>
+    <div class="nav-spacer"></div>
+    <div class="nav-items nav-items--s2">
+      <a class="nav-item" onclick="navigate('s-academy')">Webinars</a>
+      <a class="nav-item">Blog</a>
+      <a class="nav-item">Calendario de Eventos</a>
+      <a class="nav-item active">Material Digital</a>
+      <a class="nav-item">Tus Beneficios</a>
+    </div>
+    <button class="hamburger" onclick="toggleMenu('menu-s2')" aria-label="Menú">
+      <span></span><span></span><span></span>
+    </button>
+    <div class="nav-drawer" id="menu-s2">
+      <div class="nav-drawer-item" onclick="navigate('s-academy');closeMenu('menu-s2')">Webinars</div>
+      <div class="nav-drawer-item">Blog</div>
+      <div class="nav-drawer-item">Calendario de Eventos</div>
+      <div class="nav-drawer-item active">Material Digital</div>
+      <div class="nav-drawer-item">Tus Beneficios</div>
+    </div>
+  </nav>
+
+  <div class="dash-main">
+    <div class="dash-greet-row">
+      <span class="dash-greet-txt">¡Hola, Carlos!</span>
+      <div class="badge-gold">
+        <span class="badge-gold-star">★</span>
+        <span class="badge-gold-txt">ORO</span>
+      </div>
+    </div>
+
+    <span class="section-label">Equipos Activos</span>
+    <div class="card-row">
+      <div class="equip-card">
+        <div class="equip-card__img" style="background-image:url('./images/equipos-arl-performx.png')"></div>
+        <div class="equip-card__body">
+          <div class="status-badge">
+            <div class="status-dot"></div>
+            <span class="status-txt">Activo</span>
+          </div>
+          <span class="equip-name">ARL PERFORM'X</span>
+          <button class="equip-btn equip-btn--active" onclick="navigate('s-academy')">Ir a la Academia</button>
+        </div>
+      </div>
+      <div class="equip-card">
+        <div class="equip-card__img" style="background-image:url('./images/equipos-arl-optimx.png')"></div>
+        <div class="equip-card__body">
+          <div class="status-badge">
+            <div class="status-dot"></div>
+            <span class="status-txt">Activo</span>
+          </div>
+          <span class="equip-name">ARL OPTIM'X</span>
+          <button class="equip-btn equip-btn--active" onclick="navigate('s-academy')">Ir a la Academia</button>
+        </div>
+      </div>
+    </div>
+
+    <span class="section-label">Equipos Disponibles</span>
+    <div class="card-row">
+      <div class="equip-card">
+        <div class="equip-card__img" style="background-image:url('./images/equipos-arl-optimx.png')">
+          <div class="equip-card__lock-overlay">
+            <svg width="36" height="36" viewBox="0 0 24 24" fill="none" stroke="#6B7280" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <rect width="18" height="11" x="3" y="11" rx="2" ry="2"/>
+              <path d="M7 11V7a5 5 0 0 1 10 0v4"/>
+            </svg>
+          </div>
+        </div>
+        <div class="equip-card__body">
+          <span class="equip-name equip-name--muted">ARL OPTIM'X</span>
+          <button class="equip-btn equip-btn--locked" onclick="navigate('s-product')">Ver Ficha Técnica</button>
+        </div>
+      </div>
+      <div class="equip-card">
+        <div class="equip-card__img" style="background-image:url('./images/equipos-arl-9900-xrf-xrd.png')">
+          <div class="equip-card__lock-overlay">
+            <svg width="36" height="36" viewBox="0 0 24 24" fill="none" stroke="#6B7280" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <rect width="18" height="11" x="3" y="11" rx="2" ry="2"/>
+              <path d="M7 11V7a5 5 0 0 1 10 0v4"/>
+            </svg>
+          </div>
+        </div>
+        <div class="equip-card__body">
+          <span class="equip-name equip-name--muted">ARL 9900 XRF/XRD</span>
+          <button class="equip-btn equip-btn--locked" onclick="navigate('s-product')">Ver Ficha Técnica</button>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+
+<!-- =====================================================
+     SCREEN 3 – ACADEMY
+     ===================================================== -->
+<div class="screen screen-academy" id="s-academy">
+
+  <nav class="navbar navbar--alt">
+    <div class="nav-logo" onclick="navigate('s-dashboard')">
+      <img src="./images/Logo Thermo.png" alt="Thermo Fisher Scientific" class="nav-logo-img">
+    </div>
+    <div class="nav-items">
+      <a class="nav-item nav-item--alt" onclick="navigate('s-academy')">Webinars</a>
+      <a class="nav-item nav-item--alt">Blog</a>
+      <a class="nav-item nav-item--alt">Calendario de Eventos</a>
+      <a class="nav-item nav-item--alt">Material Digital</a>
+      <a class="nav-item nav-item--alt">Tus Beneficios</a>
+    </div>
+    <button class="hamburger" onclick="toggleMenu('menu-s3')" aria-label="Menú">
+      <span></span><span></span><span></span>
+    </button>
+    <div class="nav-drawer" id="menu-s3">
+      <div class="nav-drawer-item active" onclick="navigate('s-academy');closeMenu('menu-s3')">Webinars</div>
+      <div class="nav-drawer-item">Blog</div>
+      <div class="nav-drawer-item">Calendario de Eventos</div>
+      <div class="nav-drawer-item">Material Digital</div>
+      <div class="nav-drawer-item">Tus Beneficios</div>
+    </div>
+  </nav>
+
+  <div class="page-header">
+    <span class="page-breadcrumb">Dashboard  /  Academia: ARL PERFORM'X</span>
+    <span class="page-title">Academia: ARL PERFORM'X</span>
+  </div>
+
+  <div class="academy-body">
+    <aside class="academy-sidebar">
+      <span class="sb-section-title">PROGRESO DEL CURSO</span>
+
+      <div class="progress-step" style="padding:12px 0 0 0">
+        <div class="step-left">
+          <div class="step-circle step-circle--done">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg>
+          </div>
+          <div class="step-line"></div>
+        </div>
+        <div class="step-right">
+          <span class="step-lbl">MÓDULO 1</span>
+          <span class="step-name">Básico</span>
+          <span class="step-status step-status--done">Completado</span>
+        </div>
+      </div>
+
+      <div class="progress-step">
+        <div class="step-left">
+          <div class="step-circle step-circle--active">
+            <span style="font-size:14px;font-weight:700;color:#fff">2</span>
+          </div>
+          <div class="step-line"></div>
+        </div>
+        <div class="step-right">
+          <span class="step-lbl">MÓDULO 2</span>
+          <span class="step-name">Intermedio</span>
+          <span class="step-status step-status--active">En progreso</span>
+        </div>
+      </div>
+
+      <div class="progress-step" style="padding-top:12px">
+        <div class="step-left">
+          <div class="step-circle step-circle--locked">
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#9CA3AF" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+              <rect width="18" height="11" x="3" y="11" rx="2" ry="2"/>
+              <path d="M7 11V7a5 5 0 0 1 10 0v4"/>
+            </svg>
+          </div>
+        </div>
+        <div class="step-right">
+          <span class="step-lbl step-lbl--muted">MÓDULO 3</span>
+          <span class="step-name step-name--muted">Avanzado</span>
+          <span class="step-status step-status--locked">Bloqueado</span>
+        </div>
+      </div>
+    </aside>
+
+    <main class="academy-main">
+      <!-- Módulo 1: Completado -->
+      <div class="module-card">
+        <div class="module-thumb" style="background-image:url('./images/generated-1776189780181.png')">
+          <div class="module-play-wrap">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="#fff" stroke="#fff" stroke-width="1"><polygon points="5 3 19 12 5 21 5 3"/></svg>
+          </div>
+        </div>
+        <div class="module-content">
+          <div class="module-top">
+            <span class="module-title">Módulo 1 – Básico: Introducción y fundamentos</span>
+            <span class="mod-badge mod-badge--done">Completado</span>
+          </div>
+          <span class="module-prog-lbl">Progreso del módulo: 100%</span>
+          <div class="module-prog-bar"><div class="module-prog-fill module-prog-fill--100"></div></div>
+          <button class="mod-btn mod-btn--red" onclick="navigate('s-eval')">Ver Evaluación</button>
+        </div>
+      </div>
+
+      <!-- Módulo 2: En progreso -->
+      <div class="module-card">
+        <div class="module-thumb" style="background-image:url('./images/generated-1776189796087.png')">
+          <div class="module-play-wrap">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="#fff" stroke="#fff" stroke-width="1"><polygon points="5 3 19 12 5 21 5 3"/></svg>
+          </div>
+        </div>
+        <div class="module-content">
+          <div class="module-top">
+            <span class="module-title">Módulo 2 – Intermedio: Operación y calibración</span>
+            <span class="mod-badge mod-badge--active">En progreso</span>
+          </div>
+          <span class="module-prog-lbl">Progreso del módulo: 60%</span>
+          <div class="module-prog-bar"><div class="module-prog-fill module-prog-fill--60"></div></div>
+          <button class="mod-btn mod-btn--red" onclick="navigate('s-clase')">Continuar Módulo</button>
+        </div>
+      </div>
+
+      <!-- Módulo 3: Bloqueado -->
+      <div class="module-card module-card--muted">
+        <div class="module-thumb module-thumb--locked">
+          <svg width="36" height="36" viewBox="0 0 24 24" fill="none" stroke="#FFFFFF" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <rect width="18" height="11" x="3" y="11" rx="2" ry="2"/>
+            <path d="M7 11V7a5 5 0 0 1 10 0v4"/>
+          </svg>
+        </div>
+        <div class="module-content">
+          <div class="module-top">
+            <span class="module-title module-title--muted">Módulo 3 – Avanzado: Mantenimiento preventivo</span>
+            <span class="mod-badge mod-badge--locked">Bloqueado</span>
+          </div>
+          <span class="module-msg">Completa el módulo Intermedio para desbloquear este contenido.</span>
+          <button class="mod-btn mod-btn--grey">Módulo bloqueado</button>
+        </div>
+      </div>
+    </main>
+  </div>
+</div>
+
+
+<!-- =====================================================
+     SCREEN 4 – PRODUCT SHEET
+     ===================================================== -->
+<div class="screen screen-product" id="s-product">
+
+  <nav class="navbar navbar--alt">
+    <div class="nav-logo" onclick="navigate('s-dashboard')">
+      <img src="./images/Logo Thermo.png" alt="Thermo Fisher Scientific" class="nav-logo-img">
+    </div>
+    <div class="nav-items">
+      <a class="nav-item nav-item--alt">Webinars</a>
+      <a class="nav-item nav-item--alt">Blog</a>
+      <a class="nav-item nav-item--alt">Calendario de Eventos</a>
+      <a class="nav-item nav-item--alt">Material Digital</a>
+      <a class="nav-item nav-item--alt">Tus Beneficios</a>
+    </div>
+    <button class="hamburger" onclick="toggleMenu('menu-s4')" aria-label="Menú">
+      <span></span><span></span><span></span>
+    </button>
+    <div class="nav-drawer" id="menu-s4">
+      <div class="nav-drawer-item">Webinars</div>
+      <div class="nav-drawer-item">Blog</div>
+      <div class="nav-drawer-item">Calendario de Eventos</div>
+      <div class="nav-drawer-item">Material Digital</div>
+      <div class="nav-drawer-item">Tus Beneficios</div>
+    </div>
+  </nav>
+
+  <div class="product-hero">
+    <div class="product-hero-img">
+      <span class="product-img-tag">ARL 9900 XRF/XRD</span>
+    </div>
+    <div class="product-details">
+      <span class="product-bc">Dashboard  /  Catálogo  /  ARL 9900 XRF/XRD</span>
+      <span class="product-name">ARL 9900 XRF/XRD</span>
+      <p class="product-tagline">Analizador combinado XRF/XRD de última generación para análisis elemental y de fases simultáneo en entornos industriales exigentes.</p>
+      <div class="product-divider"></div>
+      <span class="specs-title">ESPECIFICACIONES TÉCNICAS</span>
+      <div class="specs-list">
+        <span class="spec-item">•  Tecnología: Fluorescencia de rayos X (XRF) + Difracción (XRD) combinada</span>
+        <span class="spec-item">•  Rango elemental: Berilio (Be) a Americio (Am), de trazas a %; 100% simultáneo</span>
+        <span class="spec-item">•  Detector: SDD de alta resolución energética + detector de difracción 2D</span>
+        <span class="spec-item">•  Preparación de muestra: Mínima — sólidos, polvos, líquidos y capas delgadas</span>
+        <span class="spec-item">•  Normas: ISO, ASTM, EN aplicables a industria cementera, minería y metalurgia</span>
+      </div>
+      <div class="video-thumb">
+        <div class="video-play-circle">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="#FFFFFF" stroke="#FFFFFF" stroke-width="1"><polygon points="5 3 19 12 5 21 5 3"/></svg>
+        </div>
+        <span class="video-label">Ver video del producto — ARL 9900 XRF/XRD</span>
+      </div>
+      <div class="prod-btn-row">
+        <button class="prod-btn prod-btn--primary">Solicitar Cotización</button>
+        <button class="prod-btn prod-btn--outline">Descargar Brochure PDF</button>
+      </div>
+    </div>
+  </div>
+
+  <div class="product-footer">
+    <span class="footer-left">© 2025 Thermo Fisher Scientific Inc. Todos los derechos reservados.</span>
+    <div class="footer-right">
+      <span class="footer-link">info.latam@thermofisher.com</span>
+      <span class="footer-link">+52 (55) 5091-0800</span>
+      <span class="footer-link footer-link--red">thermofisher.com/mx</span>
+    </div>
+  </div>
+</div>
+
+
+<!-- =====================================================
+     SCREEN 5 – CLASE
+     ===================================================== -->
+<div class="screen screen-clase" id="s-clase">
+
+  <nav class="navbar navbar--alt">
+    <div class="nav-logo" onclick="navigate('s-dashboard')">
+      <img src="./images/Logo Thermo.png" alt="Thermo Fisher Scientific" class="nav-logo-img">
+    </div>
+    <div class="nav-items">
+      <a class="nav-item nav-item--alt">Webinars</a>
+      <a class="nav-item nav-item--alt">Blog</a>
+      <a class="nav-item nav-item--alt">Calendario de Eventos</a>
+      <a class="nav-item nav-item--alt">Material Digital</a>
+      <div style="background:#E71316;border-radius:6px;padding:8px 16px;cursor:pointer">
+        <span style="font-size:13px;font-weight:500;color:#FFFFFF">Tus Beneficios</span>
+      </div>
+    </div>
+    <button class="hamburger" onclick="toggleMenu('menu-s5')" aria-label="Menú">
+      <span></span><span></span><span></span>
+    </button>
+    <div class="nav-drawer" id="menu-s5">
+      <div class="nav-drawer-item">Webinars</div>
+      <div class="nav-drawer-item">Blog</div>
+      <div class="nav-drawer-item">Calendario de Eventos</div>
+      <div class="nav-drawer-item">Material Digital</div>
+      <div class="nav-drawer-item" style="color:#E71316;font-weight:500">Tus Beneficios</div>
+    </div>
+  </nav>
+
+  <div class="breadcrumb-bar">
+    <span class="bc-item" onclick="navigate('s-dashboard')">Dashboard</span>
+    <span class="bc-sep">›</span>
+    <span class="bc-item" onclick="navigate('s-academy')">Academia: ARL PERFORM'X</span>
+    <span class="bc-sep">›</span>
+    <span class="bc-item bc-item--current">Módulo 1 – Básico</span>
+  </div>
+
+  <div class="clase-body">
+    <div class="clase-main">
+      <div class="video-player">
+        <iframe src="https://www.youtube.com/embed/1euCi_kFcw4" title="Módulo 1 – Básico: Introducción y fundamentos" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+      </div>
+
+      <div class="lesson-info-row">
+        <div class="li-info">
+          <span class="li-title">Lección 1: Introducción a la Técnica de Pipeteo</span>
+          <span class="li-meta-txt">Instructor: Dr. María García  ·  Duración: 18 min 42 seg</span>
+        </div>
+        <button class="li-done-btn" onclick="navigate('s-eval')">Marcar como completado</button>
+      </div>
+
+      <div class="tabs-container">
+        <div class="tab-bar">
+          <div class="tab active" onclick="switchTab(this, 'tab-desc')">Descripción</div>
+          <div class="tab" onclick="switchTab(this, 'tab-recursos')">Recursos</div>
+          <div class="tab" onclick="switchTab(this, 'tab-notas')">Notas</div>
+        </div>
+        <div id="tab-desc" class="tab-content">
+          <p class="tab-desc">En esta lección aprenderás las técnicas fundamentales del pipeteo correcto, un proceso crítico en cualquier laboratorio de investigación o análisis clínico.</p>
+          <p class="tab-desc">Cubriremos los diferentes tipos de pipetas, su calibración, mantenimiento y las mejores prácticas para garantizar la precisión y reproducibilidad de tus resultados experimentales.</p>
+          <p class="tab-desc" style="color:#555555">Al finalizar esta lección serás capaz de seleccionar la pipeta adecuada para cada tipo de muestra y ejecutar el procedimiento con exactitud.</p>
+        </div>
+        <div id="tab-recursos" class="tab-content" style="display:none">
+          <p class="tab-desc">Recursos del módulo: guías, presentaciones y materiales de apoyo estarán disponibles aquí.</p>
+        </div>
+        <div id="tab-notas" class="tab-content" style="display:none">
+          <p class="tab-desc">Tus notas personales de esta lección aparecerán aquí.</p>
+        </div>
+      </div>
+    </div>
+
+    <aside class="clase-sidebar">
+      <div class="sb-mod-header">
+        <span class="sb-mod-title">Módulo 1 – Básico</span>
+        <span class="sb-mod-sub">5 lecciones  ·  1h 32min</span>
+        <div class="sb-prog-row">
+          <span class="sb-prog-txt">Progreso</span>
+          <span class="sb-prog-pct">40%</span>
+        </div>
+        <div class="sb-prog-bg"><div class="sb-prog-fill"></div></div>
+      </div>
+      <div class="lesson-list">
+        <div class="lesson-item lesson-item--active">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#E71316" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polygon points="5 3 19 12 5 21 5 3"/></svg>
+          <div class="lesson-info-col">
+            <span class="lesson-num-lbl lesson-num-lbl--red">LECCIÓN 1</span>
+            <span class="lesson-title-lbl lesson-title-lbl--dark">Introducción a la Técnica de Pipeteo</span>
+          </div>
+          <span class="lesson-dur-lbl">18:42</span>
+        </div>
+        <div class="lesson-item">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#22C55E" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg>
+          <div class="lesson-info-col">
+            <span class="lesson-num-lbl lesson-num-lbl--green">LECCIÓN 2</span>
+            <span class="lesson-title-lbl lesson-title-lbl--mid">Tipos de Pipetas y Aplicaciones</span>
+          </div>
+          <span class="lesson-dur-lbl">22:15</span>
+        </div>
+        <div class="lesson-item">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#22C55E" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg>
+          <div class="lesson-info-col">
+            <span class="lesson-num-lbl lesson-num-lbl--green">LECCIÓN 3</span>
+            <span class="lesson-title-lbl lesson-title-lbl--mid">Calibración y Mantenimiento</span>
+          </div>
+          <span class="lesson-dur-lbl">19:30</span>
+        </div>
+        <div class="lesson-item lesson-item--faded">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#CCCCCC" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <rect width="18" height="11" x="3" y="11" rx="2" ry="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/>
+          </svg>
+          <div class="lesson-info-col">
+            <span class="lesson-num-lbl lesson-num-lbl--grey">LECCIÓN 4</span>
+            <span class="lesson-title-lbl lesson-title-lbl--light">Buenas Prácticas de Laboratorio</span>
+          </div>
+          <span class="lesson-dur-lbl lesson-dur-lbl--grey">25:10</span>
+        </div>
+        <div class="lesson-item lesson-item--faded">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#CCCCCC" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <rect width="18" height="11" x="3" y="11" rx="2" ry="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/>
+          </svg>
+          <div class="lesson-info-col">
+            <span class="lesson-num-lbl lesson-num-lbl--grey">LECCIÓN 5</span>
+            <span class="lesson-title-lbl lesson-title-lbl--light">Evaluación Final del Módulo</span>
+          </div>
+          <span class="lesson-dur-lbl lesson-dur-lbl--grey">06:45</span>
+        </div>
+      </div>
+    </aside>
+  </div>
+</div>
+
+
+<!-- =====================================================
+     SCREEN 6 – EVALUACIÓN
+     ===================================================== -->
+<div class="screen screen-eval" id="s-eval">
+
+  <nav class="navbar navbar--alt">
+    <div class="nav-logo" onclick="navigate('s-dashboard')">
+      <img src="./images/Logo Thermo.png" alt="Thermo Fisher Scientific" class="nav-logo-img">
+    </div>
+    <div class="nav-items">
+      <a class="nav-item nav-item--alt">Webinars</a>
+      <a class="nav-item nav-item--alt">Blog</a>
+      <a class="nav-item nav-item--alt">Calendario de Eventos</a>
+      <a class="nav-item nav-item--alt">Material Digital</a>
+      <a class="nav-item nav-item--alt">Tus Beneficios</a>
+    </div>
+    <button class="hamburger" onclick="toggleMenu('menu-s6')" aria-label="Menú">
+      <span></span><span></span><span></span>
+    </button>
+    <div class="nav-drawer" id="menu-s6">
+      <div class="nav-drawer-item">Webinars</div>
+      <div class="nav-drawer-item">Blog</div>
+      <div class="nav-drawer-item">Calendario de Eventos</div>
+      <div class="nav-drawer-item">Material Digital</div>
+      <div class="nav-drawer-item">Tus Beneficios</div>
+    </div>
+  </nav>
+
+  <div class="eval-header">
+    <div class="eval-hdr-left">
+      <span class="eval-hdr-bc">Dashboard  /  Academia: ARL PERFORM'X  /  Módulo 1 – Básico</span>
+      <span class="eval-hdr-title">Evaluación: Módulo 1 – Básico</span>
+    </div>
+    <div class="eval-timer">
+      <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#666666" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+        <line x1="10" x2="14" y1="2" y2="2"/>
+        <line x1="12" x2="15" y1="14" y2="11"/>
+        <circle cx="12" cy="14" r="8"/>
+      </svg>
+      <span class="eval-timer-txt" id="timer-display">Tiempo restante: 08:34</span>
+    </div>
+  </div>
+
+  <div class="eval-body">
+    <div class="eval-main">
+      <div class="eval-prog-row">
+        <span class="eval-prog-lbl" id="prog-label">Pregunta 3 de 10</span>
+        <div class="eval-prog-bar">
+          <div class="eval-prog-fill" id="prog-fill" style="width:30%"></div>
+        </div>
+        <span class="eval-prog-pct" id="prog-pct">30%</span>
+      </div>
+
+      <div class="eval-card" id="question-card">
+        <div class="eval-card-meta">
+          <div class="eval-tag"><span class="eval-tag-txt" id="q-tag">Fundamentos XRF</span></div>
+          <span class="eval-qnum" id="q-num">PREGUNTA 3</span>
+        </div>
+        <p class="eval-question" id="q-text">¿Cuál es el principio físico fundamental en el que se basa la técnica de Fluorescencia de Rayos X (XRF) para la identificación elemental de una muestra?</p>
+        <div class="eval-answers" id="answers-container"></div>
+      </div>
+
+      <div class="eval-nav-btns">
+        <button class="eval-btn eval-btn--prev" onclick="prevQuestion()">← Pregunta anterior</button>
+        <button class="eval-btn eval-btn--next" onclick="nextQuestion()">Siguiente pregunta →</button>
+      </div>
+    </div>
+
+    <aside class="eval-sidebar">
+      <span class="qmap-title">MAPA DE PREGUNTAS</span>
+      <div class="qmap-prog">
+        <span class="qmap-prog-txt" id="qmap-answered">3 de 10 respondidas</span>
+        <span class="qmap-prog-pct" id="qmap-pct">30%</span>
+      </div>
+      <div class="qmap-bar"><div class="qmap-bar-fill" id="qmap-fill" style="width:30%"></div></div>
+      <div class="qmap-grid" id="qmap-grid"></div>
+      <div class="qmap-legend">
+        <div class="legend-item">
+          <div class="legend-dot legend-dot--green"></div>
+          <span class="legend-txt">Respondida correctamente</span>
+        </div>
+        <div class="legend-item">
+          <div class="legend-dot legend-dot--red"></div>
+          <span class="legend-txt">Pregunta actual</span>
+        </div>
+        <div class="legend-item">
+          <div class="legend-dot legend-dot--grey"></div>
+          <span class="legend-txt">Sin responder</span>
+        </div>
+      </div>
+      <div class="eval-sb-divider"></div>
+      <div class="score-card">
+        <span class="score-lbl">PUNTUACIÓN ACTUAL</span>
+        <span class="score-val" id="score-val">3 de 3 correctas</span>
+        <span class="score-hint">¡Excelente! Sigue así para aprobar el módulo.</span>
+      </div>
+      <button class="eval-final-btn" onclick="navigate('s-dashboard')">Finalizar evaluación</button>
+    </aside>
+  </div>
+</div>
+
+<script src="app.js"></script>
+</body>
+</html>

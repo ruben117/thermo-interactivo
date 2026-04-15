@@ -1,0 +1,10 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(mkdir -p /C/OF/apps/thermo-interactivo/images)",
+      "Bash(cp \"/C/Users/ruben/OneDrive/Proyectos/Pencil/images/\"*.png /C/OF/apps/thermo-interactivo/images/)",
+      "Bash(cp \"/C/Users/ruben/OneDrive/Proyectos/Pencil/Logo Thermo.png\" /C/OF/apps/thermo-interactivo/images/)",
+      "mcp__Claude_Preview__preview_start"
+    ]
+  }
+}
